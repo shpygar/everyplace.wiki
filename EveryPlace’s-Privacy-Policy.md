@@ -1,37 +1,51 @@
+The privacy of your data is our major concern and we are dedicated to comply with personal data protection regulations.
 
-EveryPlace is an mobile phone app providing registered users of Instagram to download, save, re-post photos; create and share your Instagram’s photo albums. EveryPlace also allows you to locate other Instagram’s users. (the “Services”).
+Please read our Data Privacy which is intended to introduce the way your data is processed when you are using the EveryPlace application and how you might exercise your rights.
 
-This Privacy Policy describes how and when EveryPlace collects, uses and shares your information when you use our Services. EveryPlace receives your information through our APIs, applications and from our partners and other third parties. For example, you send us information when you use EveryPlace app, or access Instagram from an application such as EveryPlace Apps for iOS, or Android. When using any of our Services you consent to the collection, transfer, manipulation, storage, disclosure and other uses of your information as described in this Privacy Policy. Irrespective of which country you reside in or supply information from, you authorize EveryPlace to use your information in Hong Kong and any other country where EveryPlace operates.
+**1. Why do we process your data?**
+We process your personal data to enable your full use the EveryPlace application and its range of functionalities.
+
+Essentially, we are processing your data:
+- so you can create a EveryPlace user account;
+- so you can save the places of your interest;
+- to improve our service;
+- to carry out statistics.
+
+**2. What is the legal basis for processing?**
+The processing implemented is essentially based on the contractual relationship between you and us following your acceptance of our general terms and conditions of the EveryPlace application when creating an account for the first time. In some cases, the legal basis may also be our legitimate interest.
+
+**3. What type of data are we processing?**
+We collect the bare minimum of data necessary to enable you to use all the functionalities of the EveryPlace application:
+
+- your name, surname, possibly your Facebook username for 
+- your account management and profile;
+- your app data (maps, places) to allow you to retrieve everything from any device you use;
+- the email you send to our support (through iosradetel@gmail.com);
+
+For analytics and statistics purpose, to ensure the application is working as intended, we might collect your device location and IP whe the application is used.
+
+**4. Who is the recipient of your data?**
+We do not resell your personal data. The business model of the EveryPlace application is by no means based on the sale of your personal data to third parties. In this respect, the only persons authorized to use your data are our employees as part of your use of the EveryPlace application. We underline that our employees are bound by a specific privacy agreement regarding your data.
+
+We work with some providers with whom we can transmit anonymised data about you, for analytics purposes and for specific features of the app. 
+These data recipients include:
+- Google Firebase (https://firebase.google.com/terms)
+
+As an example of such data we can collect for analytics purpose, we might collect and send to the above data recipiens:
+- Device location and IP
+- Login method
+
+**5. How long is your data retained?**
+Your data is processed for a limited period of time that we define in the light of the legal and contractual constraints and, failing that, according to our needs.
+
+**6. Your rights**
+You have the following rights with respect to your personal data:
+- a right to ask us to confirm that your data is processed, to access this data and to request a copy;
+- a right to rectify any of your data that would be erroneous or obsolete;
+- a right to obtain the erasure of your data if you objected to its processing for commercial prospecting purposes or if you decides to erase your EveryPlace account.
+Please note that only the user involved in the processing may exercise the rights provided for hereinabove.
+
+**7. How do we protect your data?**
+We implement the technical and organizational measures we believe are appropriate to prevent the unauthorized destruction, loss, alteration or disclosure of your personal data.
 
 If you have any questions or comments about this Privacy Policy, please contact us at iosradetel@gmail.com.
-
-**Information Collection and Use**
-
-We collect and use your information below to provide our Services and to measure and improve our Services from time to time.
-
-**Share, Re-post & Settings:** Our Services are primarily designed to help you share your Instagram’s albums with the world. Most of the information you provide us is information you are asking us to make public. This includes not only your photos or videos under your Instagram’s account and the metadata provided with EveryPlace, such as when you re-post or share your Instagram photo album, and many other bits of information that result from your use of the Services. We may use this information to customize the content we show you, including advertisements or our promotions. Our default setting is almost always to make the information you provide public for as long as you do not delete it from EveryPlace, but we generally give you settings to make the information more private if you want. Our Services broadly and instantly disseminate your public information to a wide range of users, customers, and services. When you share information or content like photos, videos, and links via the Services, you should think carefully about what you are making public.
-
-**Location Information:** We may use other data from your device to determine location, for example, information about wireless networks or cell towers near your mobile device, or your IP address. We may use and store information about your location to provide features of our Services to improve and customize the Services, for example, with more relevant content like local trends, stories, ads, and suggestions for people to follow. Learn more about EveryPlace use of location here, and how to set your location preferences here.
-
-**Links:** EveryPlace may keep track of how you interact with links across our Services, including our third-party services, and client applications, by redirecting clicks or through other means. We do this to help improve our Services, to provide more relevant advertising, and to be able to share aggregate statistics such as the frequency of a particular link being clicked on.
-
-**Cookies:** Like many apps, we use cookies and similar technologies to collect additional application usage data and to improve our Services, but we do not require cookies for many parts of our Services such as searching and looking at public user profiles. EveryPlace may use both session cookies and persistent cookies to better understand how you interact with our Services, to monitor aggregate usage by our users and traffic routing on our Services, and to customize and improve our Services. Most applications automatically accept cookies.
-
-**Google Analytics:** We will also install Google Analytics in the apps, devices, or mobile apps to collect your behaviors in using our Services. We will also recommend some other services that may be suitable or appeal to you based on our analysis.
-
-**Log Data:** When you use EveryPlace, we may receive information ("Log Data") such as your IP address, device information (including device and application IDs) and search terms. EveryPlace uses Log Data to provide, understand, and improve our Services.
-
-**Information Sharing and Disclosure**
-We do not disclose your private personal information except in the limited circumstances described here.
-
-**Your Consent:** We may share or disclose your information at your direction, such as when you authorize a third-party web client or application to access your EveryPlace
-Law and Harm: Notwithstanding anything to the contrary in this Policy, we may preserve or disclose your information if we believe that it is reasonably necessary to comply with a law, regulation or legal request; to protect the safety of any person; to address fraud, security or technical issues; or to protect EveryPlace's rights or property. However, nothing in this Privacy Policy is intended to limit any legal defenses or objections that you may have to a third party, including a government, request to disclose your information.
-
-**Business Transfers and Affiliates:** In the event that EveryPlace is involved in a bankruptcy, merger, acquisition, reorganization or sale of assets, your information may be sold or transferred as part of that transaction. This Privacy Policy will apply to your information as transferred to the new entity. We may also disclose information about you to our corporate affiliates in order to help provide, understand, and improve our Services including the delivery of ads.
-
-**Non-Private or Non-Personal Information:** We may share or disclose your non-private, aggregated or otherwise non-personal information, such as your public user profile information, the people you share your information with, or the number of users who clicked on a particular link (even if only one did), or reports to advertisers about unique users who saw or clicked on their ads after we have removed any private personal information (such as your name or contact information).
-
-**Changes to this Policy**
-We may revise this Privacy Policy from time to time. The most current version of the policy will govern our use of your information and will always be at https://github.com/shpygar/everyplace/wiki/EveryPlace%E2%80%99s-Privacy-Policy. If we make a change to this policy that, in our sole discretion, is material, we will update https://github.com/shpygar/everyplace/wiki/EveryPlace%E2%80%99s-Privacy-Policy. By continuing to access or use the Services after those changes become effective, you agree to be bound by the revised Privacy Policy.
-
-Effective: 23.10.2017
